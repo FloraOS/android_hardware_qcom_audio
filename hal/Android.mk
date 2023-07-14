@@ -125,6 +125,10 @@ LOCAL_CFLAGS += -Wno-macro-redefined
 
 LOCAL_HEADER_LIBRARIES := libhardware_headers qti_kernel_headers
 
+ifeq ($(AUDIO_FEATURE_ENABLED_HAL_V7), true)
+  LOCAL_CFLAGS += -DANDROID_U_HAL7
+endif
+
 LOCAL_SRC_FILES := \
     audio_hw.c \
     acdb.c \
