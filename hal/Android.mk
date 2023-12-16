@@ -1,4 +1,3 @@
-ifeq ($(TARGET_HAS_PROPRIETARY_HEADERS), true)
 ifneq ($(AUDIO_USE_STUB_HAL), true)
 ifeq ($(strip $(BOARD_USES_ALSA_AUDIO)),true)
 LOCAL_PATH := $(call my-dir)
@@ -395,6 +394,5 @@ LOCAL_CFLAGS += -Wno-tautological-compare
 LOCAL_CFLAGS += -Wno-unused-function
 LOCAL_CFLAGS += -Wno-unused-local-typedef
 
-endif
 endif
 endif
