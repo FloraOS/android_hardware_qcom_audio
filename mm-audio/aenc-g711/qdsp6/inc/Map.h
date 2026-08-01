@@ -30,6 +30,9 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #define _MAP_H_
 
 #include <stdio.h>
+// <cstddef> only for the declaration of namespace std: clang rejects a
+// using-directive for a namespace nothing has declared yet.
+#include <cstddef>
 using namespace std;
 
 template <typename T,typename T2>

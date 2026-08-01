@@ -33,6 +33,9 @@ IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 #include "omx_log.h"
 
+// <cstddef> only for the declaration of namespace std: clang rejects a
+// using-directive for a namespace nothing has declared yet.
+#include <cstddef>
 using namespace std;
 
 uint32_t gOmxLogLevel;

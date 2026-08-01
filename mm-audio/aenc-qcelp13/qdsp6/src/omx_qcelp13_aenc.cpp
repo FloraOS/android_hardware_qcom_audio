@@ -41,6 +41,9 @@ ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #include "omx_qcelp13_aenc.h"
 #include <errno.h>
 
+// <cstddef> only for the declaration of namespace std: clang rejects a
+// using-directive for a namespace nothing has declared yet.
+#include <cstddef>
 using namespace std;
 #define SLEEP_MS 100
 
